@@ -1,0 +1,19 @@
+ul{
+    background-color: white;
+    width: 200px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+li{
+    color: rgb(0, 125, 139);
+    margin: 10px;
+    transition: 0.3s;
+}
+
+
+li:hover{
+    color: blue;
+    font-size: 22px;
+    cursor: pointer;
+}
